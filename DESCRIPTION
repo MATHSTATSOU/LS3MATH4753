@@ -1,0 +1,10 @@
+Package: LS3MATH4753
+Title: Functions from LS 3
+Version: 0.0.0.9000
+Authors@R: 
+    person("Wayne", "Stewart", , "wayne.s.stewart@ou.edu", role = c("aut", "cre"))
+Description: This is an example package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
